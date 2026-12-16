@@ -1,0 +1,50 @@
+{
+  "name": "Sarthak Kumar Srivastav",
+  "username": "its-sarthak-27",
+  "semester": "Undergraduate \u00b7 5th semester",
+  "location": "Delhi NCR / Noida preferred",
+  "headline": "AI / ML \u00b7 Full-stack development \u00b7 Software engineering",
+  "tagline": "Building intelligent software for real-world problems.",
+  "linkedin": "https://www.linkedin.com/in/sarthak-kumar-srivastav-b80050361/",
+  "instagram": "https://www.instagram.com/its.sarthak.27",
+  "typing": [
+    "Learning, building and evolving.",
+    "Exploring generative AI.",
+    "Creating intelligent applications."
+  ],
+  "skills": {
+    "Languages": [
+      "Python",
+      "C++",
+      "JavaScript",
+      "SQL"
+    ],
+    "Frontend": [
+      "React.js",
+      "HTML5",
+      "CSS3"
+    ],
+    "Backend": [
+      "Node.js",
+      "Express.js"
+    ],
+    "AI & ML": [
+      "Machine Learning",
+      "Deep Learning",
+      "NLP",
+      "Generative AI"
+    ],
+    "Data & databases": [
+      "Pandas",
+      "NumPy",
+      "PostgreSQL",
+      "MongoDB"
+    ],
+    "Engineering": [
+      "Data Structures",
+      "Git & GitHub",
+      "Cloud Deployment",
+      "AI-assisted Coding"
+    ]
+  }
+}

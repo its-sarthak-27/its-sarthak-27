@@ -1,0 +1,33 @@
+[
+  {
+    "name": "QuizNova AI",
+    "description": "AI-powered quiz platform for individual practice and hosted multiplayer quizzes.",
+    "stack": "React \u00b7 Node.js \u00b7 PostgreSQL \u00b7 Socket.IO \u00b7 Gemini",
+    "features": "AI quiz generation \u00b7 question banks \u00b7 live multiplayer \u00b7 leaderboard \u00b7 forms",
+    "status": "Personal flagship \u00b7 user supplied"
+  },
+  {
+    "name": "Defentra AI",
+    "repo": "Defentra-AI",
+    "description": "Synthetic-data payment risk intelligence and chargeback defense demonstration. It is not connected to real payment networks.",
+    "stack": "React \u00b7 Vite \u00b7 FastAPI \u00b7 scikit-learn",
+    "features": "Explainable scoring \u00b7 evidence reconstruction \u00b7 audit trail \u00b7 human approval",
+    "status": "Featured public repository"
+  },
+  {
+    "name": "Dreamy Drapes",
+    "repo": "Dreamy-Drapes",
+    "description": "React/Vite frontend project with Tailwind and Vercel configuration in its repository.",
+    "stack": "JavaScript \u00b7 React \u00b7 Vite \u00b7 Tailwind CSS",
+    "features": "Frontend project \u00b7 reusable UI development",
+    "status": "Frontend development"
+  },
+  {
+    "name": "DSA in C++",
+    "repo": "DSA-CPP",
+    "description": "A structured C++ learning repository with practice questions and lecture-based exercises.",
+    "stack": "C++ \u00b7 Data Structures \u00b7 Algorithms",
+    "features": "Control flow \u00b7 patterns \u00b7 functions \u00b7 arrays \u00b7 practice problems",
+    "status": "Engineering foundations"
+  }
+]

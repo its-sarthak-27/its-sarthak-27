@@ -1,0 +1,5 @@
+{
+ "dark":{"bg":"#0B1424","panel":"#111F32","text":"#F0F5FF","muted":"#9CAFC5","accent":"#58E5CE","second":"#8DA7FF","line":"#273C52"},
+ "light":{"bg":"#F1F6FA","panel":"#FFFFFF","text":"#152B3E","muted":"#486479","accent":"#087D76","second":"#405DD0","line":"#C8D9E5"},
+ "animation": true
+}
