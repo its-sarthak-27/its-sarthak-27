@@ -12,7 +12,11 @@ class Parser(HTMLParser):
   if self.skip:return
   if t in ('h1','h2','h3','p','li'):self.tag=t;self.buf=''
   if t=='br':self.buf+='\n'
-  if t=='img':self.items.append(('img',a['src']))
+  if t=='img':
+   if 'social-' in a['src']:
+    if self.items and self.items[-1][0]=='social': self.items[-1][1].append(a['src'])
+    else: self.items.append(('social',[a['src']]))
+   else: self.items.append(('img',a['src']))
  def handle_data(self,d):
   if self.tag and not self.skip:self.buf+=d
  def handle_endtag(self,t):
@@ -29,11 +33,20 @@ for mode in ('dark','light'):
   fonts='/usr/share/fonts/truetype/dejavu/'
   def font(size,bold=False):return ImageFont.truetype(fonts+('DejaVuSans-Bold.ttf' if bold else 'DejaVuSans.ttf'),size)
   for kind,content in p.items:
+   if kind=='social':
+    aw=min(168,(inside-16)//len(content)); start=pad+(inside-aw*len(content)-8*(len(content)-1))//2
+    for idx,src in enumerate(content):
+     with tempfile.TemporaryDirectory() as tmp:
+      target=Path(tmp)/'render.png';subprocess.run(['inkscape',str(R/src),'--export-filename='+str(target)],stdout=subprocess.DEVNULL,stderr=subprocess.DEVNULL,check=True)
+      badge=Image.open(target).convert('RGBA');badge=badge.resize((aw,round(aw*badge.height/badge.width)),Image.Resampling.LANCZOS);im.paste(badge,(start+idx*(aw+8),y),badge)
+    y+=badge.height+14;continue
    if kind=='img':
     src=R/content.replace('-light.svg',f'-{mode}.svg')
     with tempfile.TemporaryDirectory() as tmp:
      target=Path(tmp)/'render.png'
-     subprocess.run(['inkscape',str(src),'--export-filename='+str(target)],stdout=subprocess.DEVNULL,stderr=subprocess.DEVNULL,check=True)
+     if src.suffix=='.svg':
+      subprocess.run(['inkscape',str(src),'--export-filename='+str(target)],stdout=subprocess.DEVNULL,stderr=subprocess.DEVNULL,check=True)
+     else: target=src
      asset=Image.open(target).convert('RGBA');asset=asset.resize((inside,round(inside*asset.height/asset.width)),Image.Resampling.LANCZOS);im.paste(asset,(pad,y),asset);y+=asset.height+14
     continue
    size={'h1':24,'h2':21,'h3':18,'p':14,'li':14}[kind] if device=='mobile' else {'h1':28,'h2':23,'h3':19,'p':16,'li':16}[kind]

@@ -1,0 +1,1 @@
+Technology logo SVGs from Simple Icons (https://github.com/simple-icons/simple-icons), distributed under CC0 1.0 for the project; brand trademarks remain their respective owners' property. Icons are used solely for identification, not endorsement. Line icons from Lucide (https://lucide.dev), see LICENSE-lucide.txt.

@@ -4,13 +4,15 @@
 
 <p align="center"><strong>AI / ML · Full-stack development · Software engineering</strong></p>
 
-<p align="center"><a href="https://www.linkedin.com/in/sarthak-kumar-srivastav-b80050361/">LinkedIn</a> · <a href="https://github.com/its-sarthak-27?tab=repositories">Repositories</a> · <a href="https://github.com/its-sarthak-27">GitHub</a></p>
+<p align="center"><a href="https://www.linkedin.com/in/sarthak-kumar-srivastav-b80050361/"><img src="assets/brand/social-linkedin.svg" width="168" alt="LinkedIn"></a> <a href="https://github.com/its-sarthak-27"><img src="assets/brand/social-github.svg" width="168" alt="GitHub"></a> <a href="https://github.com/its-sarthak-27?tab=repositories"><img src="assets/brand/social-repos.svg" width="168" alt="Repositories"></a></p>
 
 <p align="center">Undergraduate · 5th semester · Delhi NCR / Noida preferred</p>
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/brand/terminal-dark.svg"><img src="assets/brand/terminal-light.svg" alt="Learning, building and evolving." width="100%"></picture>
 
 <h2>About me</h2>
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/brand/about-dark.svg"><img src="assets/brand/about-light.svg" alt="AI and ML, full stack and career focus" width="100%"></picture>
 
 <p>I am an AI/ML undergraduate who enjoys building practical software, from full-stack web applications to intelligent tools. I work across Python, JavaScript and C++ and explore how machine learning and generative AI can support useful products.</p>
 
@@ -106,10 +108,18 @@
 
 <h2>Career direction</h2>
 
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/brand/journey-dark.svg"><img src="assets/brand/journey-light.svg" alt="Career direction" width="100%"></picture>
+
 <ul><li><strong>Foundations:</strong> C++, data structures, Python and web development.</li><li><strong>Building:</strong> full-stack systems, ML applications, deployment workflows.</li><li><strong>Exploring:</strong> deep learning, NLP and generative AI engineering.</li><li><strong>Next goal:</strong> contribute to real engineering teams and build dependable AI-powered products.</li></ul>
+
+<h2>From Varanasi, with curiosity</h2>
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/brand/varanasi-dark.svg"><img src="assets/brand/varanasi-light.svg" alt="Made with curiosity from Varanasi" width="100%"></picture>
+
+<div align="center"><img src="assets/photos/varanasi.webp" width="100%" alt="Original illustrated skyline of Varanasi, Benaras, India"></div>
 
 <h2>Connect</h2>
 
-<p><a href="https://www.linkedin.com/in/sarthak-kumar-srivastav-b80050361/">LinkedIn</a> · <a href="https://github.com/its-sarthak-27">GitHub</a> · <a href="https://www.instagram.com/its.sarthak.27">Instagram</a></p>
+<p align="center"><a href="https://www.linkedin.com/in/sarthak-kumar-srivastav-b80050361/"><img src="assets/brand/social-linkedin.svg" width="168" alt="LinkedIn"></a> <a href="https://github.com/its-sarthak-27"><img src="assets/brand/social-github.svg" width="168" alt="GitHub"></a> <a href="https://www.instagram.com/its.sarthak.27"><img src="assets/brand/social-instagram.svg" width="168" alt="Instagram"></a></p>
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/brand/footer-dark.svg"><img src="assets/brand/footer-light.svg" alt="Always learning. Always building. Always evolving." width="100%"></picture>
